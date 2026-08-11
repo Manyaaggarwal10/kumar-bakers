@@ -79,16 +79,13 @@ export default function LandingPage() {
             <div>
               <h2 className="font-display text-3xl sm:text-4xl text-choc-900 mb-3">About Kumar Bakers</h2>
               <p className="text-choc-700/90 leading-relaxed max-w-2xl">
-                Kumar Bakers started in 1989 as a single oven in a family
-                kitchen. Three decades on, we still measure flour by hand,
-                fold batter the slow way, and use the same butter-cream
-                recipe our founder wrote on the back of a ration card. No
-                shortcuts, no preservatives — just honest, from-scratch
-                baking for our neighbourhood.
+                At Kumar Bakers, we believe great food brings people together. 
+                From freshly baked cakes to delicious snacks and beverages, 
+                we offer a variety of treats prepared with care and quality.
               </p>
               <div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold text-choc-800">
                 <span className="inline-flex items-center gap-1.5">
-                  <Heart size={16} className="text-toffee-500" /> Family recipe since 1989
+                  <Heart size={16} className="text-toffee-500" /> Made with Love & Care
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Wheat size={16} className="text-toffee-500" /> Baked fresh daily
@@ -109,8 +106,7 @@ export default function LandingPage() {
             </div>
             <h3 className="font-display text-xl text-choc-900 mb-2">Visit Us</h3>
             <p className="text-choc-700/90 text-sm leading-relaxed">
-              12 Maple Street Market, Sector 21, Faridabad, Haryana — right
-              next to the corner flower stall. Open daily, 8:00 AM to 9:30 PM.
+              B-4 DDA Market, Paschim Vihar, New Delhi- 110063 . Open daily, 9:00 AM to 10:00 PM.
             </p>
           </div>
         </div>
@@ -124,9 +120,9 @@ export default function LandingPage() {
             <h3 className="font-display text-xl text-choc-900 mb-2">Contact</h3>
             <p className="text-choc-700/90 text-sm leading-relaxed">
               Call ahead for custom orders and celebration cakes: <br />
-              <span className="font-semibold text-choc-900">+91 98765 43210</span>
+              <span className="font-semibold text-choc-900">+91 9711294581</span>
               <br />
-              hello@kumarbakers.example
+              <span className="font-semibold text-choc-900">01142316343</span>
             </p>
           </div>
         </div>
