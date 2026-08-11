@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-100 text-choc-900 font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    background: #F6C9D8;
+    color: #3D2314;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #DE7C3E;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .paper-card {
+    @apply bg-cream-100 rounded-[28px] shadow-card border border-choc-800/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-choc-800 text-cream-100 font-display font-semibold rounded-full shadow-button hover:-translate-y-0.5 hover:shadow-buttonHover active:translate-y-0.5 active:shadow-buttonActive transition-all duration-150 disabled:opacity-60 disabled:pointer-events-none;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 bg-cream-100 text-choc-800 font-semibold rounded-full border-2 border-choc-800/15 hover:border-toffee-500 hover:text-toffee-600 transition-colors duration-150 disabled:opacity-60 disabled:pointer-events-none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
