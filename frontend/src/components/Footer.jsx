@@ -17,25 +17,10 @@ export default function Footer() {
             <span className="font-display text-xl font-semibold">Kumar Bakers</span>
           </div>
           <p className="text-cream-300/80 text-sm leading-relaxed max-w-xs">
-            Small-batch cakes, cookies and savouries, baked fresh every morning
+            Small-batch cakes, snacks and savouries, baked fresh every morning
             with recipes passed down three generations.
           </p>
-          <div className="flex items-center gap-3 mt-4">
-            <a
-              href="#"
-              aria-label="Kumar Bakers on Instagram"
-              className="w-9 h-9 rounded-full bg-cream-100/10 flex items-center justify-center hover:bg-toffee-500 transition-colors"
-            >
-              <Instagram size={16} />
-            </a>
-            <a
-              href="#"
-              aria-label="Kumar Bakers on Facebook"
-              className="w-9 h-9 rounded-full bg-cream-100/10 flex items-center justify-center hover:bg-toffee-500 transition-colors"
-            >
-              <Facebook size={16} />
-            </a>
-          </div>
+         
         </div>
 
         <div>
@@ -45,11 +30,11 @@ export default function Footer() {
           <ul className="space-y-3 text-sm text-cream-300/90">
             <li className="flex items-start gap-2.5">
               <MapPin size={16} className="mt-0.5 shrink-0 text-toffee-400" />
-              <span>12 Maple Street Market, Sector 21, Faridabad, Haryana</span>
+              <span>B-4 DDA Market, Paschim Vihar,New Delhi- 110063</span>
             </li>
             <li className="flex items-start gap-2.5">
               <Clock size={16} className="mt-0.5 shrink-0 text-toffee-400" />
-              <span>Open daily · 8:00 AM – 9:30 PM</span>
+              <span>Open daily · 9:00 AM – 10:00 PM</span>
             </li>
           </ul>
         </div>
@@ -61,18 +46,14 @@ export default function Footer() {
           <ul className="space-y-3 text-sm text-cream-300/90">
             <li className="flex items-center gap-2.5">
               <Phone size={16} className="shrink-0 text-toffee-400" />
-              <span>+91 98765 43210</span>
-            </li>
-            <li className="flex items-center gap-2.5">
-              <span className="w-4 text-center text-toffee-400">✉</span>
-              <span>hello@kumarbakers.example</span>
+              <span>+91 9711294581</span>
             </li>
           </ul>
         </div>
       </div>
 
       <div className="relative border-t border-cream-100/10 py-5 text-center text-xs text-cream-300/60">
-        © {new Date().getFullYear()} Kumar Bakers. Baked with 🤎 in Faridabad.
+        © {new Date().getFullYear()} Kumar Bakers. Baked with 🤎 in New Delhi.
       </div>
     </footer>
   );
